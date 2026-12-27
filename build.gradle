@@ -1,0 +1,18 @@
+plugins {
+    id 'net.fabricmc.fabric-loom-remap' version '1.19.7' apply false
+}
+
+subprojects {
+    apply plugin: 'net.fabricmc.fabric-loom-remap'
+
+    dependencies {
+        minecraft 'com.mojang:minecraft:1.20.1'
+        mappings loom.officialMojangMappings()
+        modImplementation 'net.fabricmc:fabric-loader:0.16.14'
+        modImplementation 'net.fabricmc.fabric-api:fabric-api:0.92.2+1.20.1'
+    }
+
+    tasks.withType(JavaCompile).configureEach {
+        options.release = 17
+    }
+}

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "trashcan",
+  "version": "1.0.1",
+  "name": "Trash Can",
+  "description": "A trash can beside the inventory.",
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "dev.trashcan.TrashCan"
+    ],
+    "client": [
+      "dev.trashcan.client.TrashCanClient"
+    ]
+  },
+  "mixins": [
+    "trashcan.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.20.1",
+    "fabric-api": "*",
+    "java": ">=17"
+  }
+}

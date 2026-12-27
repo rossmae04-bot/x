@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "dev.trashcan.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "client": [
+    "ContainerScreenAccessor"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "itemmultiplier",
+  "version": "1.0.0",
+  "name": "Item Multiplier",
+  "description": "Picked-up items are multiplied by 10. Gear is not.",
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "dev.itemmultiplier.ItemMultiplier"
+    ]
+  },
+  "mixins": [
+    "itemmultiplier.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.20.1",
+    "fabric-api": "*",
+    "java": ">=17"
+  }
+}

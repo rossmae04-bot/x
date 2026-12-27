@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "fasthealing",
+  "version": "1.0.0",
+  "name": "Fast Healing",
+  "description": "Natural health regeneration is 5x faster.",
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "dev.fasthealing.FastHealing"
+    ]
+  },
+  "mixins": [
+    "fasthealing.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.20.1",
+    "fabric-api": "*",
+    "java": ">=17"
+  }
+}
